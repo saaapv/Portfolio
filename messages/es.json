@@ -1,0 +1,447 @@
+{
+  "metadata": {
+    "siteName": "Santiago Pantoja",
+    "title": "Santiago Pantoja — Ingeniero de Sistemas, Servicio al Cliente Bilingüe y Artista",
+    "titleTemplate": "%s · Santiago Pantoja",
+    "description": "Portafolio de Santiago Pantoja: ingeniero de sistemas que desarrolla productos web y artista que crea video, diseño y motion. Desde Medellín, Colombia.",
+    "keywords": "Santiago Pantoja, ingeniero de sistemas, desarrollador web, editor de video, diseñador gráfico, tatuador, Medellín, Colombia, portafolio"
+  },
+  "common": {
+    "skipToContent": "Saltar al contenido",
+    "loading": "Cargando…",
+    "close": "Cerrar",
+    "downloadCv": "Descargar CV",
+    "externalLink": "(se abre en una pestaña nueva)"
+  },
+  "nav": {
+    "label": "Navegación principal",
+    "home": "Inicio",
+    "about": "Sobre mí",
+    "tech": "Ingeniería",
+    "art": "Arte",
+    "experience": "Experiencia",
+    "projects": "Proyectos",
+    "contact": "Contacto",
+    "openMenu": "Abrir menú",
+    "closeMenu": "Cerrar menú",
+    "menu": "Menú"
+  },
+  "language": {
+    "label": "Idioma",
+    "es": "Español",
+    "en": "English",
+    "switchTo": "{code}: cambiar idioma a {language}"
+  },
+  "footer": {
+    "rights": "© {year} Santiago Pantoja. Todos los derechos reservados.",
+    "builtWith": "Hecho con Next.js y mucho café.",
+    "backToTop": "Volver arriba",
+    "navTitle": "Navegación",
+    "contactTitle": "Contacto",
+    "socialTitle": "Redes",
+    "tagline": "Ingeniero que programa. Artista que crea.",
+    "location": "Medellín, Colombia",
+    "emailLabel": "Correo",
+    "phoneLabel": "Teléfono",
+    "linkedin": "LinkedIn",
+    "github": "GitHub",
+    "previousPortfolio": "Portafolio anterior"
+  },
+  "hero": {
+    "name": "Santiago Pantoja",
+    "eyebrow": "Medellín, Colombia",
+    "rolesLabel": "Perfiles",
+    "bio": "Ingeniero de Sistemas especializado en soporte técnico, resolución de problemas tecnológicos y atención al cliente bilingüe, combinando conocimientos técnicos con habilidades de comunicación y resolución de problemas.",
+    "ctaWork": "Ver mi trabajo",
+    "scroll": "Ir a la siguiente sección",
+    "photoAlt": "Foto de Santiago Pantoja"
+  },
+  "dual": {
+    "title": "Pensamiento lógico, visión creativa",
+    "engineer": {
+      "label": "Ingeniero",
+      "description": "Precisión, estructura y sistemas que funcionan."
+    },
+    "artist": {
+      "label": "Artista",
+      "description": "Emoción, ritmo y detalle hecho a mano."
+    },
+    "ctaTech": "Explorar perfil técnico",
+    "ctaArt": "Explorar perfil creativo"
+  },
+  "skills": {
+    "title": "Stack y herramientas",
+    "label": "Tecnologías y herramientas que uso",
+    "categories": {
+      "frontend": "Frontend",
+      "backend": "Backend",
+      "security": "Seguridad",
+      "it": "IT / Redes",
+      "data": "Datos",
+      "ecommerce": "E-commerce",
+      "crm": "CRM",
+      "art": "Arte",
+      "video": "Video",
+      "design": "Diseño"
+    }
+  },
+  "featured": {
+    "title": "Proyectos destacados",
+    "subtitle": "Una muestra de lo técnico, lo creativo y lo que mezcla ambos."
+  },
+  "showreel": {
+    "title": "Showreel",
+    "subtitle": "Una selección de video, motion y diseño en movimiento.",
+    "dialogLabel": "Showreel de Santiago Pantoja",
+    "replaceNote": ""
+  },
+  "player": {
+    "play": "Reproducir",
+    "pause": "Pausar",
+    "mute": "Silenciar",
+    "unmute": "Activar sonido",
+    "seek": "Posición del video",
+    "fullscreen": "Pantalla completa"
+  },
+  "timeline": {
+    "title": "Trayectoria",
+    "subtitle": "Algunas etapas que me formaron como ingeniero y como creativo.",
+    "viewAll": "Ver trayectoria completa"
+  },
+  "contactCta": {
+    "title": "¿Trabajamos juntos?",
+    "subtitle": "Cuéntame tu idea y construyamos algo único.",
+    "ctaTalk": "Hablemos"
+  },
+  "projects": {
+    "eyebrow": "Portafolio",
+    "title": "Proyectos",
+    "subtitle": "Trabajo técnico, creativo y lo que nace de mezclar ambos. Filtra por línea.",
+    "filterLabel": "Filtrar proyectos",
+    "filters": {
+      "all": "Todos",
+      "dev": "Dev",
+      "art": "Arte",
+      "mixed": "Mixto"
+    },
+    "viewProject": "Ver proyecto",
+    "moreStack": "{count} más",
+    "empty": "No hay proyectos en esta categoría todavía.",
+    "detail": {
+      "back": "Todos los proyectos",
+      "mediaAlt": "Imagen principal del proyecto {title}",
+      "galleryAlt": "{title}: imagen {n} de {total}",
+      "sampleNote": "",
+      "sections": {
+        "challenge": "Reto",
+        "solution": "Solución",
+        "result": "Resultado",
+        "stack": "Stack",
+        "gallery": "Galería",
+        "videos": "Galería de videos",
+        "links": "Enlaces",
+        "related": "Proyectos relacionados"
+      },
+      "repo": "Ver repositorio",
+      "demo": "Ver demo",
+      "noLinks": "Este proyecto no tiene enlaces públicos.",
+      "playVideo": "Reproducir video: {title}"
+    },
+    "listTitle": "Lista de proyectos"
+  },
+  "about": {
+    "eyebrow": "Sobre mí",
+    "title": "Entre código y creatividad.",
+    "subtitle": "Ingeniero de Sistemas y creador digital, apasionado por la tecnología, el diseño y la creación de soluciones que combinan funcionalidad y creatividad.",
+    "photoAlt": "Retrato de Santiago Pantoja",
+    "photoNote": "",
+    "bio": "Soy Ingeniero de Sistemas y creador digital, impulsado por la curiosidad, la creatividad y la tecnología. Mi experiencia combina soporte técnico, informática, desarrollo web y diseño digital, permitiéndome abordar los desafíos desde perspectivas tanto analíticas como creativas. Disfruto explorar ideas, resolver problemas, construir experiencias digitales y transformar conceptos en soluciones prácticas. Creo que la tecnología es mucho más que una herramienta: es un espacio para crear, experimentar y dar vida a nuevas ideas.",
+    "tabsLabel": "Secciones de la biografía",
+    "tabs": {
+      "story": {
+        "label": "Historia"
+      },
+      "philosophy": {
+        "label": "Filosofía"
+      },
+      "tools": {
+        "label": "Herramientas",
+        "intro": "Mi caja de herramientas cubre las dos líneas. Estas son las que uso a diario."
+      }
+    },
+    "timeline": {
+      "title": "De ingeniero a ingeniero y artista",
+      "subtitle": "La trayectoria en tres movimientos."
+    },
+    "tools": {
+      "title": "Herramientas",
+      "subtitle": "Lo que uso para construir, proteger y crear.",
+      "items": {
+        "code": "Código",
+        "web": "Web",
+        "security": "Seguridad",
+        "networks": "Redes",
+        "data": "Datos",
+        "ecommerce": "E-commerce",
+        "video": "Video",
+        "design": "Diseño",
+        "illustration": "Ilustración",
+        "photo": "Fotografía",
+        "tattoo": "Tatuaje",
+        "motion": "Motion"
+      }
+    }
+  },
+  "tech": {
+    "eyebrow": "Engineer",
+    "title": "Ingeniería con método",
+    "subtitle": "Desarrollo web, seguridad y sistemas. Código limpio, redes entendidas y decisiones medibles.",
+    "ctaProjects": "Ver proyectos dev",
+    "ctaCase": "Ir al caso de estudio",
+    "skills": {
+      "title": "Habilidades",
+      "subtitle": "Por categoría. Los nombres de herramientas no se traducen."
+    },
+    "projects": {
+      "title": "Proyectos dev",
+      "subtitle": "Filtra por tipo de stack.",
+      "filterLabel": "Filtrar por stack",
+      "filters": {
+        "all": "Todos",
+        "web": "Web",
+        "security": "Seguridad",
+        "ecommerce": "E-commerce",
+        "creative": "Creativo"
+      }
+    },
+    "case": {
+      "eyebrow": "Caso de estudio",
+      "title": "Auditoría de seguridad WiFi: WPA, WPA2 y WPA3",
+      "subtitle": "Mi tesis de grado en Ingeniería de Sistemas.",
+      "sampleNote": "",
+      "context": {
+        "title": "Contexto",
+        "text": "Las redes WiFi son la puerta de entrada de hogares y empresas, y todavía conviven tres generaciones de seguridad con niveles de protección muy distintos."
+      },
+      "objective": {
+        "title": "Objetivo",
+        "text": "Comparar la resistencia de WPA, WPA2 y WPA3 frente a ataques conocidos, en un entorno controlado y con una metodología repetible."
+      },
+      "method": {
+        "title": "Metodología",
+        "intro": "Cuatro fases sobre Kali Linux, siempre en un laboratorio propio y con autorización."
+      },
+      "findings": {
+        "title": "Hallazgos",
+        "intro": "Comparativo de los tres protocolos.",
+        "columns": {
+          "protocol": "Protocolo",
+          "encryption": "Cifrado",
+          "risk": "Riesgo principal",
+          "level": "Resistencia"
+        },
+        "rows": {
+          "wpa": {
+            "encryption": "TKIP (RC4)",
+            "risk": "Cifrado débil y vulnerabilidades conocidas de TKIP.",
+            "level": "Baja"
+          },
+          "wpa2": {
+            "encryption": "AES-CCMP",
+            "risk": "El handshake capturado permite ataques de diccionario fuera de línea si la clave es débil.",
+            "level": "Media"
+          },
+          "wpa3": {
+            "encryption": "AES + SAE",
+            "risk": "SAE evita el ataque de diccionario fuera de línea; quedan riesgos de implementación y modos de transición.",
+            "level": "Alta"
+          }
+        }
+      },
+      "conclusions": {
+        "title": "Conclusiones"
+      },
+      "diagram": {
+        "label": "Diagrama de la metodología: reconocimiento, captura, ataque y análisis",
+        "attacker": "Kali Linux",
+        "network": "Red objetivo",
+        "lab": "Laboratorio controlado"
+      }
+    },
+    "education": {
+      "title": "Formación y certificaciones"
+    }
+  },
+  "art": {
+    "eyebrow": "Artist",
+    "title": "Imagen con intención",
+    "subtitle": "Video, tatuaje, diseño y fotografía. Cada pieza empieza con una idea y termina en el detalle.",
+    "sampleNote": "",
+    "showreel": {
+      "title": "Showreel",
+      "subtitle": "Una selección de mi trabajo en movimiento.",
+      "dialogLabel": "Showreel de Santiago Pantoja"
+    },
+    "videos": {
+      "title": "Video",
+      "subtitle": "Edición, motion y piezas para redes. Haz clic en un video para verlo en grande.",
+      "play": "Reproducir {title}"
+    },
+    "tattoos": {
+      "title": "Tatuaje",
+      "subtitle": "Fineline, blackwork, lettering y color. Abre cualquier pieza para verla en grande."
+    },
+    "design": {
+      "title": "Diseño y fotografía",
+      "subtitle": "Identidad, piezas gráficas y mirada fotográfica."
+    },
+    "process": {
+      "title": "Proceso creativo",
+      "subtitle": "Cuatro pasos que se repiten en casi todo lo que hago."
+    },
+    "brands": {
+      "title": "Marcas con las que he trabajado",
+      "subtitle": "Proyectos y clientes.",
+      "listLabel": "Marcas"
+    },
+    "lightbox": {
+      "close": "Cerrar",
+      "next": "Siguiente",
+      "previous": "Anterior",
+      "label": "Galería de imágenes"
+    },
+    "tags": {
+      "fineline": "Fineline",
+      "blackwork": "Blackwork",
+      "lettering": "Lettering",
+      "color": "Color",
+      "forearm": "antebrazo",
+      "calf": "pantorrilla",
+      "shoulder": "hombro",
+      "ribs": "costillas",
+      "hand": "mano",
+      "back": "espalda",
+      "edit": "Edición",
+      "motion": "Motion",
+      "social": "Redes",
+      "spot": "Spot"
+    },
+    "open": "Ampliar {title}"
+  },
+  "experience": {
+    "eyebrow": "Trayectoria",
+    "title": "Experiencia",
+    "subtitle": "De la atención al cliente bilingüe al desarrollo, el e-commerce y la dirección creativa.",
+    "sampleNote": "",
+    "present": "Presente",
+    "kinds": {
+      "work": "Trabajo",
+      "education": "Educación"
+    },
+    "skillsLabel": "Habilidades de esta etapa",
+    "modes": {
+      "onsite": "Presencial",
+      "remote": "Remoto",
+      "hybrid": "Híbrido"
+    },
+    "listTitle": "Trayectoria profesional"
+  },
+  "contact": {
+    "eyebrow": "Contacto",
+    "title": "Hablemos",
+    "subtitle": "Cuéntame qué tienes en mente. Te respondo por correo.",
+    "aside": {
+      "title": "Contacto directo",
+      "email": "Correo",
+      "linkedin": "LinkedIn",
+      "location": "Ubicación",
+      "previous": "Portafolio anterior",
+      "cvTitle": "Mi CV",
+      "cvBody": "Un PDF con mi experiencia, formación y habilidades.",
+      "cvButton": "Descargar CV"
+    }
+  },
+  "seo": {
+    "about": {
+      "title": "Sobre mí",
+      "description": "Conoce a Santiago Pantoja, ingeniero de sistemas y artista en Medellín: su historia, su filosofía de trabajo y las herramientas con las que construye y crea."
+    },
+    "tech": {
+      "title": "Ingeniería",
+      "description": "Perfil técnico completo de Santiago Pantoja: desarrollo web, seguridad, redes, datos, e-commerce y CRM, con su tesis de auditoría WiFi sobre WPA, WPA2 y WPA3."
+    },
+    "art": {
+      "title": "Arte",
+      "description": "Portafolio artístico de Santiago Pantoja en Medellín: showreel, producción de video, tatuaje, diseño gráfico, motion y fotografía con identidad propia."
+    },
+    "experience": {
+      "title": "Experiencia",
+      "description": "Trayectoria profesional de Santiago Pantoja: iQor, Concentrix, trabajo freelance, Cromatic, Grupo ZAOS y Universidad Mariana, entre ingeniería y arte."
+    },
+    "projects": {
+      "title": "Proyectos",
+      "description": "Proyectos de desarrollo, arte y mixtos de Santiago Pantoja: auditoría de seguridad WiFi, el estudio Karma, proyectos freelance y más, con retos y resultados."
+    },
+    "contact": {
+      "title": "Contacto",
+      "description": "Escríbele a Santiago Pantoja para proyectos de desarrollo web, video, diseño o tatuaje en Medellín. Completa el formulario y recibe respuesta por correo."
+    }
+  },
+  "form": {
+    "title": "Envíame un mensaje",
+    "name": {
+      "label": "Nombre",
+      "placeholder": "Tu nombre"
+    },
+    "email": {
+      "label": "Correo",
+      "placeholder": "tu@correo.com"
+    },
+    "subject": {
+      "label": "Asunto",
+      "placeholder": "Elige un asunto",
+      "options": {
+        "project": "Proyecto de desarrollo",
+        "creative": "Proyecto creativo (video, diseño)",
+        "tattoo": "Tatuaje",
+        "job": "Oportunidad laboral",
+        "other": "Otro"
+      }
+    },
+    "message": {
+      "label": "Mensaje",
+      "placeholder": "Cuéntame sobre tu idea, plazos o dudas"
+    },
+    "honeypot": "Deja este campo vacío",
+    "submit": "Enviar mensaje",
+    "sending": "Enviando…",
+    "required": "obligatorio",
+    "success": {
+      "title": "¡Mensaje enviado!",
+      "body": "Gracias por escribir. Te respondo pronto.",
+      "again": "Enviar otro mensaje"
+    },
+    "error": {
+      "title": "No se pudo enviar",
+      "body": "Algo falló. Inténtalo de nuevo o escríbeme directamente por correo."
+    },
+    "rateLimited": "Has enviado muchos mensajes. Espera unos minutos e inténtalo de nuevo.",
+    "validation": {
+      "nameMin": "Escribe tu nombre (mínimo 2 caracteres).",
+      "nameMax": "El nombre es demasiado largo.",
+      "emailInvalid": "Escribe un correo válido.",
+      "subjectInvalid": "Elige un asunto.",
+      "messageMin": "El mensaje debe tener al menos 10 caracteres.",
+      "messageMax": "El mensaje es demasiado largo (máximo 2000)."
+    }
+  },
+  "notFound": {
+    "code": "Error 404",
+    "title": "Esta página no existe",
+    "body": "La página que buscas no existe o fue movida. Vuelve al inicio y sigue explorando.",
+    "home": "Volver al inicio"
+  },
+  "easter": {
+    "toast": "¡Modo dual activado! Ingeniería y arte, a la vez."
+  }
+}

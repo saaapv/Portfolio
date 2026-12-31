@@ -1,0 +1,262 @@
+@import "tailwindcss";
+@config "../tailwind.config.ts";
+
+/*
+ * ─────────────────────────────────────────────────────────────
+ * DESIGN TOKENS — fuente única de verdad.
+ * Para cambiar la paleta, edita SOLO este bloque.
+ * Tailwind las expone como utilidades en tailwind.config.ts.
+ * ─────────────────────────────────────────────────────────────
+ */
+:root {
+  /* Superficies */
+  --bg-base: #0a0a0f;
+  --bg-elevated: #12121a;
+  --surface: rgba(255, 255, 255, 0.04);
+  --border: rgba(255, 255, 255, 0.08);
+
+  /* Texto */
+  --fg-primary: #f5f5f7;
+  --fg-secondary: #a1a1aa;
+  --fg-muted: #6b6b76;
+
+  /* Línea INGENIERO */
+  --accent-engineer: #38bdf8;
+  --accent-engineer-2: #6366f1;
+
+  /* Línea ARTISTA */
+  --accent-artist: #fb7185;
+  --accent-artist-2: #f472b6;
+
+  /* Gradiente firma */
+  --grad-dual: linear-gradient(135deg, #38bdf8 0%, #fb7185 100%);
+
+  /* Altura de la navbar fija (la usan <main> y scroll-margin de secciones) */
+  --navbar-height: 4.5rem;
+
+  color-scheme: dark;
+}
+
+/*
+ * CONTAINER — ancho máx. 1280px, centrado, padding lateral responsive.
+ * En Tailwind 4 el container se personaliza aquí (no en tailwind.config.ts).
+ */
+@utility container {
+  width: 100%;
+  max-width: 1280px;
+  margin-inline: auto;
+  padding-inline: 1.25rem;
+
+  @media (min-width: 40rem) {
+    padding-inline: 1.5rem;
+  }
+  @media (min-width: 64rem) {
+    padding-inline: 2rem;
+  }
+  @media (min-width: 80rem) {
+    padding-inline: 2.5rem;
+  }
+}
+
+/*
+ * FULL-BLEED — rompe el Container y ocupa todo el ancho del viewport.
+ * Úsalo en franjas (marquee, fondos de sección) dentro de <main>.
+ */
+@utility full-bleed {
+  width: 100vw;
+  margin-inline: calc(50% - 50vw);
+}
+
+/*
+ * BLUEPRINT GRID — rejilla técnica sutil (línea ingeniero) que se desvanece
+ * hacia los bordes. Decorativa: aplícala a un div aria-hidden.
+ */
+.blueprint-grid {
+  background-image:
+    linear-gradient(to right, rgba(56, 189, 248, 0.08) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(56, 189, 248, 0.08) 1px, transparent 1px);
+  background-size: 56px 56px;
+  mask-image: radial-gradient(
+    ellipse 75% 65% at 50% 45%,
+    #000 25%,
+    transparent 80%
+  );
+}
+
+/*
+ * BLUEPRINT ANIMADO — la rejilla se desplaza con `transform` (compositor, no
+ * repinta) y una línea de escaneo recorre el hero técnico. El contenedor lleva
+ * la máscara (estática) y la capa interna, sobredimensionada una celda, se
+ * traslada. Solo corre con `prefers-reduced-motion: no-preference`.
+ */
+.blueprint-mask {
+  overflow: hidden;
+  mask-image: radial-gradient(ellipse 75% 65% at 50% 45%, #000 25%, transparent 80%);
+}
+.blueprint-lines {
+  inset: -56px;
+  background-image:
+    linear-gradient(to right, rgba(56, 189, 248, 0.08) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(56, 189, 248, 0.08) 1px, transparent 1px);
+  background-size: 56px 56px;
+}
+@keyframes blueprint-drift {
+  to {
+    transform: translate3d(56px, 56px, 0);
+  }
+}
+@keyframes blueprint-scan {
+  from {
+    transform: translateY(-10%);
+  }
+  to {
+    transform: translateY(110%);
+  }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .blueprint-lines {
+    animation: blueprint-drift 6s linear infinite;
+    will-change: transform;
+  }
+  .blueprint-scan {
+    animation: blueprint-scan 7s ease-in-out infinite alternate;
+    will-change: transform;
+  }
+}
+
+/*
+ * PRELOADER — el script del <head> pone `data-preloader="skip"` (sesión ya vista
+ * o reduced motion). La entrada de página (`animate-page-in`) NO espera al
+ * preloader: corre detrás del overlay opaco, así el contenido se pinta al
+ * instante y el LCP no depende del preloader. Las entradas por elemento
+ * (SplitText, reveals) sí esperan a `markPageReady()`.
+ */
+/* Carga inicial: sin fade de página (el contenido se pinta en el primer frame, mejor LCP).
+   El Preloader pasa `data-no-anim` al wrapper y retira `data-hard`; las navegaciones
+   posteriores montan un wrapper nuevo, que sí anima. */
+html[data-hard] [data-page],
+[data-page][data-no-anim] {
+  animation: none;
+}
+
+html[data-preloader="skip"] [data-preloader-overlay] {
+  display: none;
+}
+
+/* ─────────────────────────────  BASE  ───────────────────────────── */
+html {
+  background-color: var(--bg-base);
+  -webkit-text-size-adjust: 100%;
+  /* `clip` (no `hidden`): evita scroll horizontal por 100vw sin romper sticky/pin. */
+  overflow-x: clip;
+}
+
+/*
+ * El body es transparente a propósito: el color base lo pinta <html> y el
+ * <AnimatedBackground> (fixed, z-index -1) debe verse entre ambos.
+ */
+body {
+  color: var(--fg-primary);
+  font-family: var(--font-body), system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+  overflow-x: clip;
+}
+
+::selection {
+  background: color-mix(in srgb, var(--accent-engineer) 35%, transparent);
+  color: var(--fg-primary);
+}
+
+/* Foco visible y consistente (accesibilidad AA). */
+:focus-visible {
+  outline: 2px solid var(--accent-engineer);
+  outline-offset: 3px;
+  border-radius: 4px;
+}
+
+/* ─────────────────────────  CURSOR CUSTOM  ──────────────────────────
+ * <CustomCursor> añade `has-custom-cursor` a <html> solo en dispositivos
+ * con puntero fino. Se conserva el cursor nativo en campos de texto.
+ */
+html.has-custom-cursor,
+html.has-custom-cursor a,
+html.has-custom-cursor button,
+html.has-custom-cursor [role="button"],
+html.has-custom-cursor [role="tab"],
+html.has-custom-cursor label,
+html.has-custom-cursor summary {
+  cursor: none;
+}
+
+/* ─────────────────────────  SMOOTH SCROLL  ──────────────────────────
+ * Estilos recomendados por Lenis (se activan con la clase `lenis`).
+ */
+html.lenis,
+html.lenis body {
+  height: auto;
+}
+.lenis:not(.lenis-autoToggle).lenis-stopped {
+  overflow: clip;
+}
+.lenis [data-lenis-prevent] {
+  overscroll-behavior: contain;
+}
+
+/* ─────────────────────  PREFERS-REDUCED-MOTION  ─────────────────────
+ * Respeta la preferencia del sistema: sin animaciones ni scroll suave.
+ */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto !important;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/*
+ * Secciones largas bajo el pliegue: el navegador omite su layout/paint hasta
+ * que se acercan al viewport. `auto <alto>` recuerda el alto real una vez
+ * renderizadas (sin saltos de scroll). NO aplicar a secciones cuya animación
+ * depende de su geometría exacta: el pin de GSAP (#dual) ni el timeline por scroll (#experience).
+ */
+#featured,
+#showreel,
+#contact-cta,
+body > footer,
+main + footer {
+  content-visibility: auto;
+  contain-intrinsic-size: auto 720px;
+}
+
+/*
+ * REVEAL — entrada al hacer scroll (`RevealOnScroll`): solo opacity + transform.
+ * `will-change` solo mientras espera; al revelarse se libera la capa.
+ */
+.reveal {
+  opacity: 0;
+  transform: translate3d(0, var(--reveal-y, 24px), 0);
+  transition:
+    opacity var(--reveal-duration, 0.7s) cubic-bezier(0.22, 1, 0.36, 1) var(--reveal-delay, 0s),
+    transform var(--reveal-duration, 0.7s) cubic-bezier(0.22, 1, 0.36, 1) var(--reveal-delay, 0s);
+  will-change: transform, opacity;
+}
+.reveal.is-revealed {
+  opacity: 1;
+  transform: none;
+  will-change: auto;
+}
+@media (prefers-reduced-motion: reduce) {
+  .reveal {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+}

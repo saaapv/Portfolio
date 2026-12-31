@@ -1,0 +1,447 @@
+{
+  "metadata": {
+    "siteName": "Santiago Pantoja",
+    "title": "Santiago Pantoja — Systems Engineer & Artist",
+    "titleTemplate": "%s · Santiago Pantoja",
+    "description": "Portfolio of Santiago Pantoja: a systems engineer who builds web products and an artist who creates video, design and motion. Based in Medellín, Colombia.",
+    "keywords": "Santiago Pantoja, systems engineer, web developer, video editor, graphic designer, tattoo artist, Medellín, Colombia, portfolio"
+  },
+  "common": {
+    "skipToContent": "Skip to content",
+    "loading": "Loading…",
+    "close": "Close",
+    "downloadCv": "Download CV",
+    "externalLink": "(opens in a new tab)"
+  },
+  "nav": {
+    "label": "Main navigation",
+    "home": "Home",
+    "about": "About",
+    "tech": "Engineering",
+    "art": "Art",
+    "experience": "Experience",
+    "projects": "Projects",
+    "contact": "Contact",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu",
+    "menu": "Menu"
+  },
+  "language": {
+    "label": "Language",
+    "es": "Español",
+    "en": "English",
+    "switchTo": "{code}: switch language to {language}"
+  },
+  "footer": {
+    "rights": "© {year} Santiago Pantoja. All rights reserved.",
+    "builtWith": "Built with Next.js and a lot of coffee.",
+    "backToTop": "Back to top",
+    "navTitle": "Navigation",
+    "contactTitle": "Contact",
+    "socialTitle": "Social",
+    "tagline": "Engineer who codes. Artist who creates.",
+    "location": "Medellín, Colombia",
+    "emailLabel": "Email",
+    "phoneLabel": "Phone",
+    "linkedin": "LinkedIn",
+    "github": "GitHub",
+    "previousPortfolio": "Previous portfolio"
+  },
+  "hero": {
+    "name": "Santiago Pantoja",
+    "eyebrow": "Medellín, Colombia",
+    "rolesLabel": "Roles",
+    "bio": "Systems Engineer specializing in IT support, technical troubleshooting, and bilingual customer service, combining technical expertise with strong communication and problem-solving skills.",
+    "ctaWork": "See my work",
+    "scroll": "Go to the next section",
+    "photoAlt": "Photo of Santiago Pantoja"
+  },
+  "dual": {
+    "title": "Logical thinking. Creative vision.",
+    "engineer": {
+      "label": "Engineer",
+      "description": "Precision, structure and systems that work."
+    },
+    "artist": {
+      "label": "Artist",
+      "description": "Emotion, rhythm and handmade detail."
+    },
+    "ctaTech": "Explore the technical profile",
+    "ctaArt": "Explore the creative profile"
+  },
+  "skills": {
+    "title": "Stack & tools",
+    "label": "Technologies and tools I use",
+    "categories": {
+      "frontend": "Frontend",
+      "backend": "Backend",
+      "security": "Security",
+      "it": "IT / Networks",
+      "data": "Data",
+      "ecommerce": "E-commerce",
+      "crm": "CRM",
+      "art": "Art",
+      "video": "Video",
+      "design": "Design"
+    }
+  },
+  "featured": {
+    "title": "Featured projects",
+    "subtitle": "A sample of the technical, the creative and what blends both."
+  },
+  "showreel": {
+    "title": "Showreel",
+    "subtitle": "A selection of video, motion and design in movement.",
+    "dialogLabel": "Santiago Pantoja's showreel",
+    "replaceNote": ""
+  },
+  "player": {
+    "play": "Play",
+    "pause": "Pause",
+    "mute": "Mute",
+    "unmute": "Unmute",
+    "seek": "Video position",
+    "fullscreen": "Full screen"
+  },
+  "timeline": {
+    "title": "Experience",
+    "subtitle": "Some stages that shaped me as an engineer and as a creative.",
+    "viewAll": "View full experience"
+  },
+  "contactCta": {
+    "title": "Shall we work together?",
+    "subtitle": "Tell me your idea and let's build something different.",
+    "ctaTalk": "Let's talk"
+  },
+  "projects": {
+    "eyebrow": "Portfolio",
+    "title": "Projects",
+    "subtitle": "Technical work, creative work, and what comes from mixing both. Filter by line.",
+    "filterLabel": "Filter projects",
+    "filters": {
+      "all": "All",
+      "dev": "Dev",
+      "art": "Art",
+      "mixed": "Mixed"
+    },
+    "viewProject": "View project",
+    "moreStack": "{count} more",
+    "empty": "There are no projects in this category yet.",
+    "detail": {
+      "back": "All projects",
+      "mediaAlt": "Main image of the {title} project",
+      "galleryAlt": "{title}: image {n} of {total}",
+      "sampleNote": "",
+      "sections": {
+        "challenge": "Challenge",
+        "solution": "Solution",
+        "result": "Result",
+        "stack": "Stack",
+        "gallery": "Gallery",
+        "videos": "Video gallery",
+        "links": "Links",
+        "related": "Related projects"
+      },
+      "repo": "View repository",
+      "demo": "View demo",
+      "noLinks": "This project has no public links.",
+      "playVideo": "Play video: {title}"
+    },
+    "listTitle": "Project list"
+  },
+  "about": {
+    "eyebrow": "About me",
+    "title": "Between the code and the creativity.",
+    "subtitle": "Systems Engineer and digital creator, passionate about technology, design, and building solutions that blend functionality with creativity.",
+    "photoAlt": "Portrait of Santiago Pantoja",
+    "photoNote": "",
+    "bio": "I move between code and image. What I learn in one feeds the other: technical rigor gives me order and a creative eye gives me judgment.",
+    "tabsLabel": "Biography sections",
+    "tabs": {
+      "story": {
+        "label": "Story"
+      },
+      "philosophy": {
+        "label": "Philosophy"
+      },
+      "tools": {
+        "label": "Tools",
+        "intro": "My toolbox covers both lines. These are the ones I use every day."
+      }
+    },
+    "timeline": {
+      "title": "From engineer to engineer and artist",
+      "subtitle": "The journey in three movements."
+    },
+    "tools": {
+      "title": "Tools",
+      "subtitle": "What I use to build, protect and create.",
+      "items": {
+        "code": "Code",
+        "web": "Web",
+        "security": "Security",
+        "networks": "Networks",
+        "data": "Data",
+        "ecommerce": "E-commerce",
+        "video": "Video",
+        "design": "Design",
+        "illustration": "Illustration",
+        "photo": "Photography",
+        "tattoo": "Tattoo",
+        "motion": "Motion"
+      }
+    }
+  },
+  "tech": {
+    "eyebrow": "Engineer",
+    "title": "Engineering with method",
+    "subtitle": "Web development, security and systems. Clean code, understood networks and measurable decisions.",
+    "ctaProjects": "See dev projects",
+    "ctaCase": "Go to the case study",
+    "skills": {
+      "title": "Skills",
+      "subtitle": "By category. Tool names are not translated."
+    },
+    "projects": {
+      "title": "Dev projects",
+      "subtitle": "Filter by stack type.",
+      "filterLabel": "Filter by stack",
+      "filters": {
+        "all": "All",
+        "web": "Web",
+        "security": "Security",
+        "ecommerce": "E-commerce",
+        "creative": "Creative"
+      }
+    },
+    "case": {
+      "eyebrow": "Case study",
+      "title": "WiFi security audit: WPA, WPA2 and WPA3",
+      "subtitle": "My degree thesis in Systems Engineering.",
+      "sampleNote": "",
+      "context": {
+        "title": "Context",
+        "text": "WiFi networks are the gateway of homes and businesses, and three security generations with very different protection levels still coexist."
+      },
+      "objective": {
+        "title": "Objective",
+        "text": "Compare the resilience of WPA, WPA2 and WPA3 against known attacks, in a controlled environment and with a repeatable methodology."
+      },
+      "method": {
+        "title": "Methodology",
+        "intro": "Four phases on Kali Linux, always in my own lab and with authorization."
+      },
+      "findings": {
+        "title": "Findings",
+        "intro": "Comparison of the three protocols.",
+        "columns": {
+          "protocol": "Protocol",
+          "encryption": "Encryption",
+          "risk": "Main risk",
+          "level": "Resilience"
+        },
+        "rows": {
+          "wpa": {
+            "encryption": "TKIP (RC4)",
+            "risk": "Weak encryption and known TKIP vulnerabilities.",
+            "level": "Low"
+          },
+          "wpa2": {
+            "encryption": "AES-CCMP",
+            "risk": "A captured handshake allows offline dictionary attacks if the key is weak.",
+            "level": "Medium"
+          },
+          "wpa3": {
+            "encryption": "AES + SAE",
+            "risk": "SAE prevents offline dictionary attacks; implementation flaws and transition modes remain risks.",
+            "level": "High"
+          }
+        }
+      },
+      "conclusions": {
+        "title": "Conclusions"
+      },
+      "diagram": {
+        "label": "Methodology diagram: reconnaissance, capture, attack and analysis",
+        "attacker": "Kali Linux",
+        "network": "Target network",
+        "lab": "Controlled lab"
+      }
+    },
+    "education": {
+      "title": "Education and certifications"
+    }
+  },
+  "art": {
+    "eyebrow": "Artist",
+    "title": "Image with intent",
+    "subtitle": "Video, tattoo, design and photography. Every piece starts with an idea and ends in the detail.",
+    "sampleNote": "",
+    "showreel": {
+      "title": "Showreel",
+      "subtitle": "A selection of my work in motion.",
+      "dialogLabel": "Santiago Pantoja's showreel"
+    },
+    "videos": {
+      "title": "Video",
+      "subtitle": "Editing, motion and social pieces. Click a video to watch it full size.",
+      "play": "Play {title}"
+    },
+    "tattoos": {
+      "title": "Tattoo",
+      "subtitle": "Fineline, blackwork, lettering and color. Open any piece to see it larger."
+    },
+    "design": {
+      "title": "Design and photography",
+      "subtitle": "Identity, graphic pieces and a photographic eye."
+    },
+    "process": {
+      "title": "Creative process",
+      "subtitle": "Four steps that repeat in almost everything I do."
+    },
+    "brands": {
+      "title": "Brands I've worked with",
+      "subtitle": "Projects and clients.",
+      "listLabel": "Brands"
+    },
+    "lightbox": {
+      "close": "Close",
+      "next": "Next",
+      "previous": "Previous",
+      "label": "Image gallery"
+    },
+    "tags": {
+      "fineline": "Fineline",
+      "blackwork": "Blackwork",
+      "lettering": "Lettering",
+      "color": "Color",
+      "forearm": "forearm",
+      "calf": "calf",
+      "shoulder": "shoulder",
+      "ribs": "ribs",
+      "hand": "hand",
+      "back": "back",
+      "edit": "Editing",
+      "motion": "Motion",
+      "social": "Social",
+      "spot": "Spot"
+    },
+    "open": "Enlarge {title}"
+  },
+  "experience": {
+    "eyebrow": "Career",
+    "title": "Experience",
+    "subtitle": "From bilingual customer service to development, e-commerce and creative direction.",
+    "sampleNote": "",
+    "present": "Present",
+    "kinds": {
+      "work": "Work",
+      "education": "Education"
+    },
+    "skillsLabel": "Skills from this stage",
+    "modes": {
+      "onsite": "On-site",
+      "remote": "Remote",
+      "hybrid": "Hybrid"
+    },
+    "listTitle": "Career history"
+  },
+  "contact": {
+    "eyebrow": "Contact",
+    "title": "Let's talk",
+    "subtitle": "Tell me what you have in mind. I'll reply by email.",
+    "aside": {
+      "title": "Direct contact",
+      "email": "Email",
+      "linkedin": "LinkedIn",
+      "location": "Location",
+      "previous": "Previous portfolio",
+      "cvTitle": "My CV",
+      "cvBody": "A PDF with my experience, education and skills.",
+      "cvButton": "Download CV"
+    }
+  },
+  "seo": {
+    "about": {
+      "title": "About",
+      "description": "Meet Santiago Pantoja, a systems engineer and artist in Medellín: his story, his working philosophy and the tools he uses to build software and create art."
+    },
+    "tech": {
+      "title": "Engineering",
+      "description": "Santiago Pantoja's technical profile: web development, security, networks, data, e-commerce and CRM, plus his WiFi audit thesis covering WPA, WPA2 and WPA3."
+    },
+    "art": {
+      "title": "Art",
+      "description": "Santiago Pantoja's art portfolio from Medellín: showreel, video production, tattoo, graphic design, motion and photography, all with a voice of its own."
+    },
+    "experience": {
+      "title": "Experience",
+      "description": "Santiago Pantoja's professional career: iQor, Concentrix, freelance work, Cromatic, Grupo ZAOS and Universidad Mariana, between engineering and the arts."
+    },
+    "projects": {
+      "title": "Projects",
+      "description": "Dev, art and mixed projects by Santiago Pantoja: WiFi security audit, the Karma studio, freelance projects and more, each with its challenge and the outcome."
+    },
+    "contact": {
+      "title": "Contact",
+      "description": "Write to Santiago Pantoja about web development, video, design or tattoo projects in Medellín. Fill in the form and you will get a reply by email soon."
+    }
+  },
+  "form": {
+    "title": "Send me a message",
+    "name": {
+      "label": "Name",
+      "placeholder": "Your name"
+    },
+    "email": {
+      "label": "Email",
+      "placeholder": "you@email.com"
+    },
+    "subject": {
+      "label": "Subject",
+      "placeholder": "Pick a subject",
+      "options": {
+        "project": "Development project",
+        "creative": "Creative project (video, design)",
+        "tattoo": "Tattoo",
+        "job": "Job opportunity",
+        "other": "Other"
+      }
+    },
+    "message": {
+      "label": "Message",
+      "placeholder": "Tell me about your idea, timeline or questions"
+    },
+    "honeypot": "Leave this field empty",
+    "submit": "Send message",
+    "sending": "Sending…",
+    "required": "required",
+    "success": {
+      "title": "Message sent!",
+      "body": "Thanks for writing. I'll reply soon.",
+      "again": "Send another message"
+    },
+    "error": {
+      "title": "Couldn't send",
+      "body": "Something went wrong. Try again or write to me directly by email."
+    },
+    "rateLimited": "You've sent many messages. Wait a few minutes and try again.",
+    "validation": {
+      "nameMin": "Enter your name (at least 2 characters).",
+      "nameMax": "The name is too long.",
+      "emailInvalid": "Enter a valid email.",
+      "subjectInvalid": "Pick a subject.",
+      "messageMin": "The message must be at least 10 characters.",
+      "messageMax": "The message is too long (2000 max)."
+    }
+  },
+  "notFound": {
+    "code": "Error 404",
+    "title": "This page doesn't exist",
+    "body": "The page you're looking for doesn't exist or has moved. Head back home and keep exploring.",
+    "home": "Back to home"
+  },
+  "easter": {
+    "toast": "Dual mode on! Engineering and art, at once."
+  }
+}
